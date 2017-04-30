@@ -8,5 +8,7 @@ To do high speed photography, you can buy a high speed camera (pretty reasonably
 
 My regular speedlite flash has the following flash durations:
 
-```| Exposure | Duration (uS) |```
-```| 1/128    |  25.6 |```
+```
+| Exposure | Duration (uS) |
+| 1/128    |  25.6 |
+```
